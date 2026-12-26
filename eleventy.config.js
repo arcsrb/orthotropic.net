@@ -12,6 +12,8 @@ export default function (config) {
   config.addPlugin(eleventyImageTransformPlugin, {
     formats: ["webp", "jpeg"],
     widths: [700, 1400],
+    // Keeps portrait phone photos upright once their metadata is gone.
+    fixOrientation: true,
     htmlOptions: {
       imgAttributes: { loading: "lazy", decoding: "async", sizes: "(min-width: 800px) 700px, 100vw" },
     },

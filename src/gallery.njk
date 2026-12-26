@@ -1,0 +1,27 @@
+---
+layout: base.njk
+title: Gallery
+ink: 4
+art: aperture
+permalink: /gallery/
+---
+<main id="main">
+{% include "masthead.njk" %}
+{% if photos.length %}
+<div class="years">
+{%- for group in photos %}
+<section class="year">
+  <h2>{{ group.year }}</h2>
+  <ul class="photos">
+  {%- for photo in group.photos %}
+    <li><figure>
+      <img src="{{ photo.src }}" alt="{{ photo.caption or 'Untitled photo' }}" sizes="(min-width: 721px) 35vw, 92vw">
+      {% if photo.caption %}<figcaption>{{ photo.caption }}</figcaption>{% endif %}
+    </figure></li>
+  {%- endfor %}
+  </ul>
+</section>
+{%- endfor %}
+</div>
+{% else %}<p class="empty">No photos yet.</p>{% endif %}
+</main>

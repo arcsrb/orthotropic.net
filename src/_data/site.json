@@ -10,6 +10,7 @@
   "menu": [
     { "name": "About", "url": "/about/", "ink": 2, "art": "contours" },
     { "name": "Articles", "url": "/articles/", "ink": 1, "art": "load-lines" },
+    { "name": "Gallery", "url": "/gallery/", "ink": 4, "art": "aperture" },
     { "name": "Contact", "url": "/contact/", "ink": 3, "art": "ripples" }
   ]
 }

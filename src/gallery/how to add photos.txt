@@ -1,0 +1,10 @@
+Put photos in a folder for their year, for example "2027", inside this folder.
+Each year becomes a section of the Gallery page, newest first.
+
+- The file name is the caption: "Loch at dusk.jpg" reads "Loch at dusk".
+- Photos are shown in file name order. To choose the order, start each name
+  with a number: "01 Loch at dusk.jpg". The number is not shown.
+- Use JPG, PNG or WebP. HEIC photos from an iPhone are skipped, so export them
+  as JPG first.
+- Remove location data before uploading. The site strips it from its copies,
+  but the original in this public repository keeps it.
