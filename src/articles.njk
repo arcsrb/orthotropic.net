@@ -1,0 +1,12 @@
+---
+layout: base.njk
+title: Articles
+ink: 1
+art: load-lines
+permalink: /articles/
+---
+<main id="main">
+{% include "masthead.njk" %}
+{% set list = collections.articles %}{% include "list.njk" %}
+{% if not list.length %}<p class="empty">No articles yet.</p>{% endif %}
+</main>

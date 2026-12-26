@@ -1,0 +1,9 @@
+---
+permalink: /assets/colours.css
+eleventyExcludeFromCollections: true
+---
+{% set p = palettes[site.palette] -%}
+:root { --ground: {{ p.ground }}; --paper: {{ p.paper }}; --quiet: {{ p.quiet }}; --rule: {{ p.rule }}; }
+.ink-home { --ink: {{ p.home }}; }
+{% for c in p.inks %}.ink-{{ loop.index }} { --ink: {{ c }}; }
+{% endfor %}

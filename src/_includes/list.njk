@@ -1,0 +1,13 @@
+{% if list.length %}
+<ul class="posts">
+{%- for post in list %}
+  <li>
+    <time datetime="{{ post.date | isoDate }}">{{ post.date | longDate }}</time>
+    <div>
+      <h2><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
+      {% if post.data.summary %}<p>{{ post.data.summary }}</p>{% endif %}
+    </div>
+  </li>
+{%- endfor %}
+</ul>
+{% endif %}

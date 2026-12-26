@@ -1,0 +1,7 @@
+{
+  "Navy":   { "ground": "#0c1a33", "paper": "#e9edf1", "quiet": "#a0aec4", "rule": "#2d3f60", "home": "#e2b659", "inks": ["#8fc0e2", "#a8c79b", "#e39a78"] },
+  "Navy Heather": { "ground": "#0c1a33", "paper": "#e9edf1", "quiet": "#a0aec4", "rule": "#2d3f60", "home": "#c79ac6", "inks": ["#dd7d55", "#5b8a61", "#8fc0e2"] },
+  "Spruce": { "ground": "#0f1a17", "paper": "#ece9df", "quiet": "#a3aca4", "rule": "#34433d", "home": "#d98f45", "inks": ["#86aeca", "#a5b266", "#b596bd"] },
+  "Peat":   { "ground": "#1d1413", "paper": "#f0e7dd", "quiet": "#b8a79d", "rule": "#483633", "home": "#c79ac6", "inks": ["#dd7d55", "#c2b878", "#8fb3b5"] },
+  "Granite":{ "ground": "#191b1e", "paper": "#f1f1ee", "quiet": "#a9adb1", "rule": "#3d4146", "home": "#dedbd1", "inks": ["#ee7044", "#9fb9c4", "#c9b76c"] }
+}

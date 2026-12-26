@@ -1,0 +1,19 @@
+---
+layout: base.njk
+---
+<main id="main">
+<article class="report">
+  <header>
+    <h1>{{ title }}</h1>
+    {% if summary %}<p class="standfirst">{{ summary }}</p>{% endif %}
+  </header>
+  <div class="margin">
+    <time datetime="{{ page.date | isoDate }}">{{ page.date | longDate }}</time>
+    <a href="/articles/">Articles</a>
+    {% if draft %}<span>Draft, not published</span>{% endif %}
+  </div>
+  <div class="prose">
+{{ content | safe }}
+  </div>
+</article>
+</main>

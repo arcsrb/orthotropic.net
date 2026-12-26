@@ -1,0 +1,17 @@
+---
+layout: base.njk
+---
+<main id="main">
+  <div class="cover">
+    <h1>{{ site.title }}</h1>
+    <div class="scene">{% include "art/home.svg" %}</div>
+  </div>
+  <div class="contents">
+    {%- for m in site.menu %}
+    <a class="volume ink-{{ m.ink }}" href="{{ m.url }}">
+      <h2>{{ m.name }}</h2>
+      <div class="plate">{% include "art/" + m.art + ".svg" %}</div>
+    </a>
+    {%- endfor %}
+  </div>
+</main>

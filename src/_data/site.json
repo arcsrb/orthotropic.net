@@ -1,0 +1,15 @@
+{
+  "title": "orthotropic.net",
+  "url": "https://orthotropic.net",
+  "description": "",
+  "email": "orthotropic.net@gmail.com",
+  "x": "orthotropic_net",
+  "palette": "Navy Heather",
+  "headingFont": "Inter Tight",
+  "textFont": "Source Serif 4",
+  "menu": [
+    { "name": "About", "url": "/about/", "ink": 2, "art": "contours" },
+    { "name": "Articles", "url": "/articles/", "ink": 1, "art": "load-lines" },
+    { "name": "Contact", "url": "/contact/", "ink": 3, "art": "ripples" }
+  ]
+}
