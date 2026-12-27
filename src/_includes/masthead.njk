@@ -1,4 +1,5 @@
 <header class="masthead">
   <h1>{{ title }}</h1>
+  {% if textFirst %}<div class="prose">{{ content | safe }}</div>{% endif %}
   {% if art %}<div class="plate">{% include "art/" + art + ".svg" %}</div>{% endif %}
 </header>

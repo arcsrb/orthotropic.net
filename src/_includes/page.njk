@@ -3,5 +3,5 @@ layout: base.njk
 ---
 <main id="main">
 {% include "masthead.njk" %}
-{% if content | trim %}<div class="report plain"><div class="prose">{{ content | safe }}</div></div>{% else %}<div class="blank"></div>{% endif %}
+{% if content | trim and not textFirst %}<div class="report plain"><div class="prose">{{ content | safe }}</div></div>{% else %}<div class="blank"></div>{% endif %}
 </main>
